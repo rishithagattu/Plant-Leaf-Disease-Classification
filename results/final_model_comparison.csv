@@ -1,0 +1,5 @@
+Model,Test Accuracy (%)
+Random Forest,95.42048293089093
+SVM (SGDClassifier),90.466278101582
+MobileNetV2,85.76186299324036
+Custom CNN,69.150710105896
